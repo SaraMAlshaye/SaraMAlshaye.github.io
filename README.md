@@ -4,7 +4,7 @@ CSC 3302 Web Applications Development, individual project.
 
 A single-page personal CV in a vintage, scrapbook-style blog design. Visitors scroll from top to bottom through every section.
 
-**Live website:** [add your GitHub Pages link here]
+**Live website:** https://saramalshaye.github.io/?fbclid=PAVERFWAWKceVleHRuA2FlbQIxMABwZG9mAmZkaWQWUT8jekXQ7S3f06ytkv-cRzTZ64ASMnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp52Mm1Emor71varvgljiEtzNurOHUYFd3SQ31_KAtg7SiTzGkCPk5CRB_t4t_aem_RjyE0IOHVz-02KTb0brKLA
 
 ## Sections
 About Me · Education · Technical Skills · Projects · Certifications · Programs & Activities · Contact
