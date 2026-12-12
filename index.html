@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Sara Alshaye - Computer Science student at Shaqra University. Personal CV and portfolio.">
+        <title>Sara Alshaye | Personal CV</title>
+
+        <!-- Small star icon shown in the browser tab -->
+        <link rel="icon" type="image/svg+xml" href="images/star-gold.svg">
+
+        <!-- Google Fonts (font files only, not a framework) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap">
+
+        <!-- External style sheet (as in the "Linking an external style sheet" lab) -->
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+
+    <body>
+        <!-- ===================== TOP STRIP ===================== -->
+        <div class="top-strip cap">
+            <span>Issue N°01 · December 2026</span>
+            <span>a personal CV</span>
+        </div>
+
+        <!-- ===================== 1. DECORATIVE HEADER ===================== -->
+        <header class="site-header stripes">
+            <img class="header-star star-1 twinkle" src="images/star-gold.svg" alt="">
+            <img class="header-star star-2 twinkle" src="images/star-pink.svg" alt="">
+            <img class="header-star star-3 twinkle" src="images/star-green.svg" alt="">
+
+            <div class="name-label">
+                <h1>Sara Alshaye</h1>
+                <p class="tagline" id="tagline">Computer Science Student | AI &amp; Digital Innovation</p>
+            </div>
+
+            <p class="scroll-hint">scroll down to read my story ↓</p>
+        </header>
+
+        <!-- ===================== THREE-COLUMN LAYOUT ===================== -->
+        <div class="layout">
+
+            <!-- ---------- LEFT SIDEBAR (decoration) ---------- -->
+            <aside class="sidebar sidebar-left" aria-label="Side note">
+                <div class="sticky-note note-pink tilt-right">
+                    <p class="cap">Currently</p>
+                    <p class="handwritten">studying computer science &amp; building this little site</p>
+                </div>
+            </aside>
+
+            <!-- ---------- MAIN COLUMN: the CV posts ---------- -->
+            <main class="posts">
+
+                <!-- ===== 2. ABOUT ME ===== -->
+                <section id="about" class="post">
+                    <p class="cap post-label">01 · About me</p>
+                    <h2>Meet Sara</h2>
+                    <p class="lead">I’m a Computer Science student fascinated by what technology can make possible. I enjoy turning ideas into projects and exploring ways to make technology more useful and impactful.</p>
+                    <p>My curiosity lies in AI and digital innovation, especially where intelligent systems meet real-world challenges. I’m driven by the opportunity to build things that make a difference.</p>
+                </section>
+
+                <!-- ===== 3. EDUCATION ===== -->
+                <section id="education" class="post">
+                    <p class="cap post-label">02 · Education</p>
+                    <h2>Where I study</h2>
+                    <div class="education">
+                        <div class="edu-icon">
+                            <img src="images/graduation-cap.svg" alt="" width="30" height="30">
+                        </div>
+                        <div class="edu-details">
+                            <h3>Bachelor of Computer Science</h3>
+                            <p>Shaqra University · <em>expected graduation 2028</em></p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ===== 4. TECHNICAL SKILLS ===== -->
+                <section id="skills" class="post">
+                    <p class="cap post-label">03 · Technical skills</p>
+                    <h2>My toolbox</h2>
+                    <div class="skill-row">
+                        <span class="cap skill-group">Languages</span>
+                        <ul class="chips">
+                            <li class="chip">Python</li>
+                            <li class="chip">Java</li>
+                            <li class="chip">SQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-row">
+                        <span class="cap skill-group">Web</span>
+                        <ul class="chips">
+                            <li class="chip green">HTML &amp; CSS</li>
+                            <li class="chip green">JavaScript</li>
+                            <li class="chip green">Flask</li>
+                        </ul>
+                    </div>
+                    <div class="skill-row">
+                        <span class="cap skill-group">Data &amp; AI</span>
+                        <ul class="chips">
+                            <li class="chip">Machine learning</li>
+                            <li class="chip">Data visualization</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- ===== 5. PROJECTS ===== -->
+                <!-- Projects taken from github.com/SaraMAlshaye (checked against each README and its code) -->
+                <section id="projects" class="post">
+                    <p class="cap post-label">04 · Projects</p>
+                    <h2>Things I've made</h2>
+                    <div class="project-grid">
+                        <article class="project-card">
+                            <p class="cap project-tag">Team project</p>
+                            <h3>HyperPredict</h3>
+                            <p>Machine-learning model that estimates hypertension risk from CDC health-survey data, with a Flask website and a pulse sensor.</p>
+                            <ul class="tech-list" aria-label="Technologies used">
+                                <li>Python</li>
+                                <li>scikit-learn</li>
+                                <li>pandas</li>
+                                <li>Flask</li>
+                                <li>Arduino</li>
+                            </ul>
+                            <a class="cap project-link" href="https://github.com/SaraMAlshaye/HyperPredict" target="_blank" rel="noopener">View on GitHub →</a>
+                        </article>
+                        <article class="project-card">
+                            <p class="cap project-tag">Hackathon · team project</p>
+                            <h3>SafeHeal Cloud</h3>
+                            <p>Explainable AI tool that reviews Dockerfiles and security logs, explains threats and proposes safer configurations.</p>
+                            <ul class="tech-list" aria-label="Technologies used">
+                                <li>Python</li>
+                                <li>FastAPI</li>
+                                <li>NVIDIA Nemotron</li>
+                                <li>Docker</li>
+                            </ul>
+                            <a class="cap project-link" href="https://github.com/ywnu/SafeHeal-Cloud" target="_blank" rel="noopener">View on GitHub →</a>
+                        </article>
+                        <article class="project-card">
+                            <p class="cap project-tag">Hackathon · team project</p>
+                            <h3>MIDMAR · مِضمار</h3>
+                            <p>AI career mentor that matches a person's skills to career paths in the Saudi esports industry.</p>
+                            <ul class="tech-list" aria-label="Technologies used">
+                                <li>React</li>
+                                <li>TypeScript</li>
+                                <li>Gemini API</li>
+                            </ul>
+                            <a class="cap project-link" href="https://github.com/SaraMAlshaye/midmar-career-mentor" target="_blank" rel="noopener">View on GitHub →</a>
+                        </article>
+                        <article class="project-card">
+                            <p class="cap project-tag">Team project</p>
+                            <h3>AI Movie Recommendation System</h3>
+                            <p>Flask web app that recommends movies for a chosen mood using text similarity.</p>
+                            <ul class="tech-list" aria-label="Technologies used">
+                                <li>Python</li>
+                                <li>Flask</li>
+                                <li>scikit-learn</li>
+                            </ul>
+                            <a class="cap project-link" href="https://github.com/SaraMAlshaye/AI-Movie-Recommendation-System" target="_blank" rel="noopener">View on GitHub →</a>
+                        </article>
+                    </div>
+                    <p class="more-projects"><a href="https://github.com/SaraMAlshaye" target="_blank" rel="noopener">See all my repositories on GitHub →</a></p>
+                </section>
+
+                <!-- ===== 6. CERTIFICATIONS ===== -->
+                <section id="certifications" class="post">
+                    <p class="cap post-label">05 · Certifications</p>
+                    <h2 class="tight">Pinned to my corkboard</h2>
+                    <p class="handwritten hint">click a certificate to see it full size</p>
+
+                    <div class="cert-grid">
+                        <button type="button" class="cert tilt-left" onclick="openCertificate(this)">
+                            <img src="images/certificate-1.png" alt="Mathematics for Machine Learning and Data Science Specialization certificate, Coursera">
+                            <span class="cert-caption">Mathematics for Machine Learning and Data Science Specialization – Coursera</span>
+                        </button>
+                        <button type="button" class="cert tilt-right" onclick="openCertificate(this)">
+                            <img src="images/certificate-2.png" alt="Exploring Artificial Intelligence certificate, IBM SkillsBuild">
+                            <span class="cert-caption">Exploring Artificial Intelligence — IBM SkillsBuild</span>
+                        </button>
+                        <button type="button" class="cert tilt-right-small" onclick="openCertificate(this)">
+                            <img src="images/certificate-3.png" alt="Artificial Intelligence Concepts and Advanced Applications certificate, SDAIA">
+                            <span class="cert-caption">Artificial Intelligence Concepts and Advanced Applications — SDAIA (SAMAI)</span>
+                        </button>
+                        <button type="button" class="cert tilt-left-small" onclick="openCertificate(this)">
+                            <img src="images/certificate-4.png" alt="AWS Certified AI Practitioner learning path certificate, Saudi Digital Academy">
+                            <span class="cert-caption">AWS Certified AI Practitioner – Learning Path | Saudi Digital Academy, AWS & MCIT</span>
+                        </button>
+                    </div>
+                </section>
+                <!-- ===== 7. PROGRAMS AND ACTIVITIES ===== -->
+                <section id="programs" class="post">
+                    <p class="cap post-label">06 · Programs &amp; activities</p>
+                    <h2>Where I've been learning</h2>
+                    <div class="notes-row">
+                        <div class="sticky-note note-green tilt-left taped">
+                            <h3 class="handwritten note-title">programs</h3>
+                            <ul>
+                                <li>KAUST Academy Artificial Intelligence Specialization Program</li>
+                                <li>GCI World 2026 September Program – The University of Tokyo (Matsuo-Iwasawa Laboratory)</li>
+                                <li>AWS Program – Ministry of Communications and Information Technology (MCIT)</li>
+                                <li>Women Elevate (ICAIRE × IBM)</li>
+                            </ul>
+                        </div>
+                        <div class="sticky-note note-pink tilt-right taped">
+                            <h3 class="handwritten note-title">clubs &amp; communities</h3>
+                            <ul>
+                                <li>Cybersecurity Club, Shaqra University</li>
+                                <li>Artificial Intelligence Community</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ===== 8. CONTACT ===== -->
+                <section id="contact" class="post">
+                    <p class="cap post-label">07 · Contact</p>
+                    <h2>Write me a letter</h2>
+                    <div class="contact">
+                        <ul class="contact-links">
+                            <li>
+                                <a id="email-link" href="mailto:saramohameed2021@gmail.com">
+                                    <img src="images/icon-email.svg" alt="" width="20" height="20">
+                                    saramohameed2021@gmail.com
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/sara-alshaye-30b88b245" target="_blank" rel="noopener">
+                                    <img src="images/icon-linkedin.svg" alt="" width="20" height="20">
+                                    www.linkedin.com/in/sara-alshaye-30b88b245
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/SaraMAlshaye" target="_blank" rel="noopener">
+                                    <img src="images/icon-github.svg" alt="" width="20" height="20">
+                                    github.com/SaraMAlshaye
+                                </a>
+                            </li>
+                        </ul>
+
+                        <!-- Form (as in the "Forms" lab). Pressing "Send letter" opens
+                             the visitor's own email app with the message filled in. -->
+                        <form class="letter-form" id="letter-form" onsubmit="return sendLetter();">
+                            <label>Your name
+                                <input type="text" id="visitor-name" name="name" maxlength="50">
+                            </label>
+                            <label>Message
+                                <textarea id="visitor-message" name="message" rows="4"></textarea>
+                            </label>
+                            <div class="form-buttons">
+                                <input type="submit" class="btn btn-main cap" value="Send letter">
+                                <input type="reset" class="btn btn-outline cap" value="Clear" onclick="clearFormStatus()">
+                            </div>
+                            <p class="form-status" id="form-status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- ---------- RIGHT SIDEBAR (extras) ---------- -->
+            <aside class="sidebar sidebar-right" aria-label="Extras">
+                <div class="widget">
+                    <p class="cap widget-title">Mood</p>
+                    <button type="button" class="btn btn-dark cap" id="theme-button" onclick="toggleNightMode()">
+                        <span id="theme-icon" aria-hidden="true">☾</span>
+                        <span id="theme-text">Night mode</span>
+                    </button>
+                </div>
+                <div class="sticky-note note-green tilt-left">
+                    <p class="handwritten">tip: click anywhere for a little sparkle</p>
+                </div>
+                <div class="star-cluster" aria-hidden="true">
+                    <img class="twinkle" src="images/star-gold.svg" alt="" width="26" height="26">
+                    <img class="twinkle delay-1" src="images/star-pink.svg" alt="" width="20" height="20">
+                    <img class="twinkle delay-2" src="images/star-green.svg" alt="" width="16" height="16">
+                </div>
+            </aside>
+        </div>
+
+        <!-- ===================== 9. DECORATIVE FOOTER ===================== -->
+        <footer class="site-footer">
+            <p class="footer-line">thanks for visiting my little corner of the internet</p>
+            <p class="cap">© <span id="year">2026</span> Sara Alshaye · Made with HTML, CSS &amp; JavaScript</p>
+        </footer>
+
+        <!-- ===================== CERTIFICATE POP-UP ===================== -->
+        <!-- Hidden until a certificate is clicked (see openCertificate in script.js) -->
+        <div class="lightbox" id="lightbox" onclick="closeCertificate(event)" hidden>
+            <div class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+                <button type="button" class="lightbox-close" id="lightbox-close" onclick="closeCertificate()" aria-label="Close">×</button>
+                <img id="lightbox-image" src="images/certificate-1.png" alt="">
+                <p id="lightbox-caption" class="lightbox-caption"></p>
+            </div>
+        </div>
+
+        <!-- All JavaScript is in one external file -->
+        <script src="script.js"></script>
+    </body>
+</html>
