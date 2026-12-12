@@ -23,7 +23,7 @@
         <!-- ===================== TOP STRIP ===================== -->
         <div class="top-strip cap">
             <span>Issue N°01 · December 2026</span>
-            <span>a personal CV</span>
+            <span>CURRICULUM VITAE</span>
         </div>
 
         <!-- ===================== 1. DECORATIVE HEADER ===================== -->
@@ -37,7 +37,7 @@
                 <p class="tagline" id="tagline">Computer Science Student | AI &amp; Digital Innovation</p>
             </div>
 
-            <p class="scroll-hint">scroll down to read my story ↓</p>
+            <p class="scroll-hint">Scroll to explore my CV ↓</p>
         </header>
 
         <!-- ===================== THREE-COLUMN LAYOUT ===================== -->
@@ -47,7 +47,7 @@
             <aside class="sidebar sidebar-left" aria-label="Side note">
                 <div class="sticky-note note-pink tilt-right">
                     <p class="cap">Currently</p>
-                    <p class="handwritten">studying computer science &amp; building this little site</p>
+                    <p>Computer Science student focused on AI and digital innovation</p>
                 </div>
             </aside>
 
@@ -57,7 +57,7 @@
                 <!-- ===== 2. ABOUT ME ===== -->
                 <section id="about" class="post">
                     <p class="cap post-label">01 · About me</p>
-                    <h2>Meet Sara</h2>
+                    <h2>About Me</h2>
                     <p class="lead">I’m a Computer Science student fascinated by what technology can make possible. I enjoy turning ideas into projects and exploring ways to make technology more useful and impactful.</p>
                     <p>My curiosity lies in AI and digital innovation, especially where intelligent systems meet real-world challenges. I’m driven by the opportunity to build things that make a difference.</p>
                 </section>
@@ -65,7 +65,7 @@
                 <!-- ===== 3. EDUCATION ===== -->
                 <section id="education" class="post">
                     <p class="cap post-label">02 · Education</p>
-                    <h2>Where I study</h2>
+                    <h2>Education</h2>
                     <div class="education">
                         <div class="edu-icon">
                             <img src="images/graduation-cap.svg" alt="" width="30" height="30">
@@ -80,7 +80,7 @@
                 <!-- ===== 4. TECHNICAL SKILLS ===== -->
                 <section id="skills" class="post">
                     <p class="cap post-label">03 · Technical skills</p>
-                    <h2>My toolbox</h2>
+                    <h2>Technical Skills</h2>
                     <div class="skill-row">
                         <span class="cap skill-group">Languages</span>
                         <ul class="chips">
@@ -110,7 +110,7 @@
                 <!-- Projects taken from github.com/SaraMAlshaye (checked against each README and its code) -->
                 <section id="projects" class="post">
                     <p class="cap post-label">04 · Projects</p>
-                    <h2>Things I've made</h2>
+                    <h2>Projects</h2>
                     <div class="project-grid">
                         <article class="project-card">
                             <p class="cap project-tag">Team project</p>
@@ -166,8 +166,8 @@
                 <!-- ===== 6. CERTIFICATIONS ===== -->
                 <section id="certifications" class="post">
                     <p class="cap post-label">05 · Certifications</p>
-                    <h2 class="tight">Pinned to my corkboard</h2>
-                    <p class="handwritten hint">click a certificate to see it full size</p>
+                    <h2 class="tight">Certifications</h2>
+                    <p class="hint">Select a certificate to view it in full size.</p>
 
                     <div class="cert-grid">
                         <button type="button" class="cert tilt-left" onclick="openCertificate(this)">
@@ -191,10 +191,10 @@
                 <!-- ===== 7. PROGRAMS AND ACTIVITIES ===== -->
                 <section id="programs" class="post">
                     <p class="cap post-label">06 · Programs &amp; activities</p>
-                    <h2>Where I've been learning</h2>
+                    <h2>Programs &amp; Activities</h2>
                     <div class="notes-row">
                         <div class="sticky-note note-green tilt-left taped">
-                            <h3 class="handwritten note-title">programs</h3>
+                            <h3 class="note-title">Programs</h3>
                             <ul>
                                 <li>KAUST Academy Artificial Intelligence Specialization Program</li>
                                 <li>GCI World 2026 September Program – The University of Tokyo (Matsuo-Iwasawa Laboratory)</li>
@@ -203,7 +203,7 @@
                             </ul>
                         </div>
                         <div class="sticky-note note-pink tilt-right taped">
-                            <h3 class="handwritten note-title">clubs &amp; communities</h3>
+                            <h3 class="note-title">Clubs &amp; Communities</h3>
                             <ul>
                                 <li>Cybersecurity Club, Shaqra University</li>
                                 <li>Artificial Intelligence Community</li>
@@ -215,7 +215,7 @@
                 <!-- ===== 8. CONTACT ===== -->
                 <section id="contact" class="post">
                     <p class="cap post-label">07 · Contact</p>
-                    <h2>Write me a letter</h2>
+                    <h2>Contact</h2>
                     <div class="contact">
                         <ul class="contact-links">
                             <li>
@@ -238,8 +238,7 @@
                             </li>
                         </ul>
 
-                        <!-- Form (as in the "Forms" lab). Pressing "Send letter" opens
-                             the visitor's own email app with the message filled in. -->
+                        <!-- Contact form opens the visitor's email app with the message filled in. -->
                         <form class="letter-form" id="letter-form" onsubmit="return sendLetter();">
                             <label>Your name
                                 <input type="text" id="visitor-name" name="name" maxlength="50">
@@ -248,7 +247,7 @@
                                 <textarea id="visitor-message" name="message" rows="4"></textarea>
                             </label>
                             <div class="form-buttons">
-                                <input type="submit" class="btn btn-main cap" value="Send letter">
+                                <input type="submit" class="btn btn-main cap" value="Send Message">
                                 <input type="reset" class="btn btn-outline cap" value="Clear" onclick="clearFormStatus()">
                             </div>
                             <p class="form-status" id="form-status" aria-live="polite"></p>
@@ -261,14 +260,11 @@
             <!-- ---------- RIGHT SIDEBAR (extras) ---------- -->
             <aside class="sidebar sidebar-right" aria-label="Extras">
                 <div class="widget">
-                    <p class="cap widget-title">Mood</p>
+                    <p class="cap widget-title">Theme</p>
                     <button type="button" class="btn btn-dark cap" id="theme-button" onclick="toggleNightMode()">
                         <span id="theme-icon" aria-hidden="true">☾</span>
                         <span id="theme-text">Night mode</span>
                     </button>
-                </div>
-                <div class="sticky-note note-green tilt-left">
-                    <p class="handwritten">tip: click anywhere for a little sparkle</p>
                 </div>
                 <div class="star-cluster" aria-hidden="true">
                     <img class="twinkle" src="images/star-gold.svg" alt="" width="26" height="26">
@@ -280,7 +276,7 @@
 
         <!-- ===================== 9. DECORATIVE FOOTER ===================== -->
         <footer class="site-footer">
-            <p class="footer-line">thanks for visiting my little corner of the internet</p>
+            <p class="footer-line">Thank you for visiting.</p>
             <p class="cap">© <span id="year">2026</span> Sara Alshaye · Made with HTML, CSS &amp; JavaScript</p>
         </footer>
 
